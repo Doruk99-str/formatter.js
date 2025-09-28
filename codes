@@ -1,0 +1,11 @@
+function formatJSON(input) {
+  try {
+    const obj = JSON.parse(input);
+    console.log(JSON.stringify(obj, null, 2));
+  } catch (err) {
+    console.error("Invalid JSON");
+  }
+}
+
+const sample = '{"name":"Alice","age":25,"city":"Berlin"}';
+formatJSON(sample);
